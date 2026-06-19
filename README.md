@@ -53,6 +53,23 @@ The skill lives at [`.claude/skills/right-hand/SKILL.md`](.claude/skills/right-h
 To use it across all your projects, copy that folder into `~/.claude/skills/`. The skill is
 just markdown and a model, so any agent harness with a model can run the same instructions.
 
+## The dream cycle, demonstrated
+
+The point of the `--learn` pass is that every correction makes the next brief more like you. You
+can see it in this repo without running anything:
+
+- [`briefs/sample.brief.md`](briefs/sample.brief.md) is the first brief. It surfaces a small
+  newsletter sponsorship ("The Cabin Desk") as something that needs you, 7 items in all.
+- A person decided that small sponsorships are their marketing contractor's call, not theirs, and
+  ran `--learn`. That correction became a rule in
+  [`rules/learned-rules.md`](rules/learned-rules.md).
+- [`briefs/sample-after-learn.brief.md`](briefs/sample-after-learn.brief.md) is the next run. The
+  sponsorship is gone from "what needs you" (now 6 items) and sits in the ledger, handed to the
+  contractor, with the reason naming the rule you taught.
+
+Nothing was hard-coded. The system read your correction and changed its judgment. Do that every
+day for a year and it stops being a tool and starts being a right hand.
+
 ## The shape of a brief
 
 Every brief is one JSON file conforming to [`brief.schema.json`](brief.schema.json), and a

@@ -6,9 +6,9 @@ node_modules/
 .DS_Store
 *.log
 
-# Fresh briefs the skill writes on a live run land here; the committed sample
-# (briefs/sample.brief.*) is tracked, ad-hoc dated runs are not.
+# Fresh briefs the skill writes on a live run land here; the committed samples
+# (briefs/sample*.brief.*) are tracked, ad-hoc dated runs are not.
 briefs/*.brief.json
 briefs/*.brief.md
-!briefs/sample.brief.json
-!briefs/sample.brief.md
+!briefs/sample*.brief.json
+!briefs/sample*.brief.md
