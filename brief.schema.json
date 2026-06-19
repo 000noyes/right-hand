@@ -1,0 +1,61 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/right-hand/brief.schema.json",
+  "title": "Daily brief",
+  "description": "The output contract of the right-hand skill. One day's stream, triaged into the few items that need a person plus a ledger of everything else. Any renderer (web page, terminal, tablet) reads this same shape.",
+  "type": "object",
+  "required": ["date", "stream_count", "needs_you", "ledger"],
+  "additionalProperties": false,
+  "properties": {
+    "date": {
+      "type": "string",
+      "description": "The day this brief covers, ISO 8601 date.",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "stream_count": {
+      "type": "integer",
+      "description": "Total items in the raw stream this brief was built from.",
+      "minimum": 0
+    },
+    "needs_you": {
+      "type": "array",
+      "description": "The 5 to 7 items that genuinely need the person, ordered most-pressing first.",
+      "minItems": 1,
+      "maxItems": 9,
+      "items": {
+        "type": "object",
+        "required": ["id", "source", "title", "why_you", "recommended_call", "context"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "description": "Stable id of the source item." },
+          "source": { "type": "string", "enum": ["slack", "email", "task"] },
+          "title": { "type": "string", "description": "One-line subject of the item." },
+          "why_you": { "type": "string", "description": "One line on why this needs the person and not the buffer." },
+          "recommended_call": { "type": "string", "description": "The recommended decision or reply, stated plainly. A recommendation, not an action taken." },
+          "context": {
+            "type": "array",
+            "description": "The context already pulled so the person can decide fast: the prior thread, the relevant doc, the earlier decision.",
+            "items": { "type": "string" },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "ledger": {
+      "type": "array",
+      "description": "Everything else, each item disposed of with its one-line reason so the buffer is auditable, never opaque.",
+      "items": {
+        "type": "object",
+        "required": ["id", "source", "title", "disposition", "reason"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string" },
+          "source": { "type": "string", "enum": ["slack", "email", "task"] },
+          "title": { "type": "string" },
+          "disposition": { "type": "string", "enum": ["handled", "deferred", "filed"] },
+          "reason": { "type": "string", "description": "One line on why it did not need the person." }
+        }
+      }
+    }
+  }
+}
