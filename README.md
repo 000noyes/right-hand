@@ -14,8 +14,6 @@ the day's raw stream  ->  classify every item  ->  load context on the few that 
 
 ## What is real and what is demo
 
-Being honest about this up front, because the whole point is that you can read every line.
-
 - **Real:** the engine and the loop. The skill genuinely reads a stream, classifies each
   item, loads context on the ones that need a human, drafts a recommended call, and renders
   a brief plus a ledger. The `--learn` pass genuinely turns your corrections into rules the
