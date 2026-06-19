@@ -1,0 +1,125 @@
+{
+  "date": "2026-06-19",
+  "stream_count": 36,
+  "needs_you": [
+    {
+      "id": "task-01",
+      "source": "task",
+      "title": "Ship the autosave hotfix today, or hold for the release train?",
+      "why_you": "Users are losing words and only you can accept the risk of shipping outside the normal review window.",
+      "recommended_call": "Ship it today. The data-loss reports are the kind of thing that quietly ends trust in a writing app, and Nadia says the fix is small. Tell her to push it and you will take the heat if anything regresses.",
+      "context": [
+        "Priya (slack-01): a beta user since the first 100 lost about 2,000 words across three sessions, and others in Discord say the autosave spinner hangs for them too.",
+        "Nadia (slack-02): confirmed, the debounce timer does not fire when the tab loses focus, so a save queued right before a switch never lands. Fix is in a branch, small.",
+        "Nadia is asking you specifically whether to skip the review window or wait for tomorrow's release train.",
+        "This is the same autosave the whole product promise rests on."
+      ]
+    },
+    {
+      "id": "email-08",
+      "source": "email",
+      "title": "Eleanor, a first-100 paying user, is cancelling over the removed typewriter sound",
+      "why_you": "She is one of your earliest public fans and she asked for you by writing in, not for support. A templated reply would cost more than the subscription.",
+      "recommended_call": "Reply yourself, short and warm, today. Thank her for telling you, say the sound mattered to people and you are looking at bringing it back as an option. Do not over-promise a date.",
+      "context": [
+        "Eleanor V. (email-08, slack-11): with you since almost the beginning, has told every writer she knows about Marginalia, very public fan.",
+        "Cancelling because the last release removed the typewriter-sound setting, which was her trigger to sit down and write. She says she is sad, not angry.",
+        "Priya flagged it specifically because it wants a human, not a macro.",
+        "The warmer-dark-mode request (slack-08) shows users are attached to these small sensory settings, so this is a pattern worth hearing."
+      ]
+    },
+    {
+      "id": "slack-04",
+      "source": "slack",
+      "title": "Discord conflict between two top members over the import feature",
+      "why_you": "Two of your most active members are fighting in public about whether you are selling out. Only your voice settles where the company actually stands.",
+      "recommended_call": "Post a short, calm note in the main channel today about why the import feature exists and what you will and will not do to the product. Name the value, not the referee. Let Priya keep moderating the tone.",
+      "context": [
+        "Priya (slack-04): @inkwellmoot and @serif_and_sans, two of your most active members, are arguing in the main channel about the import feature, and it is making other people uncomfortable.",
+        "Priya can keep moderating but thinks a word from you on where you stand would cool it faster than her playing referee.",
+        "This is a values call about the product's direction, which is yours to make."
+      ]
+    },
+    {
+      "id": "email-06",
+      "source": "email",
+      "title": "Priti (contract engineer) wants a full-time offer",
+      "why_you": "A new salary in a five-person company is a money and team commitment only you can make.",
+      "recommended_call": "Take the call with Nadia this week. If the runway Sam just confirmed supports it, lean yes, it takes on-call off Nadia and Priti is already proven. Decide on headcount before the partnership talk, since both pull on the same capacity.",
+      "context": [
+        "Nadia (email-06): Priti has been the contract backend engineer for three months, the team likes her, she would take a full-time offer, and it would take the on-call weight off Nadia.",
+        "It commits the company to another salary. Nadia did not want to move without you.",
+        "Sam (email-07, slack-08b) just confirmed runway and burn are where you expected, so the money picture is current.",
+        "Related to the Loomhouse partnership below: both decisions compete for the same small team's time."
+      ]
+    },
+    {
+      "id": "email-02",
+      "source": "email",
+      "title": "Loomhouse wants to talk integration (a real distribution channel)",
+      "why_you": "They asked for whoever owns the roadmap, which is you, and it trades a big channel against a lot of integration work.",
+      "recommended_call": "Take an exploratory call, but do not commit scope yet. Hear what they actually want before you weigh it against the autosave work and the hire. Frame it to yourself as discovery, not a yes.",
+      "context": [
+        "Cassie at Loomhouse (email-02, forwarded by Priya): a writing community with a few hundred thousand members wants their members to open and edit Marginalia documents inside Loomhouse.",
+        "Could be a real distribution channel, could also be a lot of integration work for a small team.",
+        "They explicitly asked for a call with whoever owns the roadmap.",
+        "Weigh against the open hire (email-06): your team's capacity is the constraint, not the opportunity."
+      ]
+    },
+    {
+      "id": "email-01",
+      "source": "email",
+      "title": "Press interview request, filing Thursday",
+      "why_you": "It is your voice and your story, and it has a hard deadline this week.",
+      "recommended_call": "Say yes and grab a 30-minute slot before Thursday. Free press in the exact audience you want, and the timing forces it to the top of the week.",
+      "context": [
+        "Jordan Hale (email-01) writes a newsletter about tools for writers, is featuring the most interesting small studios, and has Marginalia on the short list.",
+        "Filing Friday, so the interview has to happen before Thursday.",
+        "This is reach you cannot buy, in your exact audience."
+      ]
+    },
+    {
+      "id": "slack-09",
+      "source": "slack",
+      "title": "Sponsor 'The Cabin Desk' (40k-subscriber writing newsletter)?",
+      "why_you": "It is a spend above Devon's budget authority, so the call is yours.",
+      "recommended_call": "Lean yes if the rate is reasonable, the audience is dead-on, but cap it at a one-issue trial and ask Devon to negotiate. Decide after you know the press interview is happening, so you do not double-spend attention on reach this week.",
+      "context": [
+        "Devon (slack-09): Margaret Lowe, who writes The Cabin Desk to about 40,000 subscribers, asked if Marginalia would sponsor her next issue.",
+        "Out of Devon's budget authority, so kicked to you.",
+        "Pairs with the press interview (email-01): both are reach plays this week, so treat them together."
+      ]
+    }
+  ],
+  "ledger": [
+    { "id": "slack-01", "source": "slack", "title": "Autosave data-loss report from a beta user", "disposition": "handled", "reason": "Priya's report, surfaced as needs-you item 1 (the hotfix decision)." },
+    { "id": "slack-02", "source": "slack", "title": "Autosave fix branch ready", "disposition": "handled", "reason": "Folded into the needs-you autosave decision, Nadia owns the code." },
+    { "id": "slack-11", "source": "slack", "title": "Priya passing Eleanor's cancellation to you", "disposition": "handled", "reason": "Surfaced as needs-you item 2 (the reply to Eleanor)." },
+    { "id": "slack-03", "source": "slack", "title": "Focus-mode mockups ready to view", "disposition": "deferred", "reason": "Theo says no rush, nothing ships this week." },
+    { "id": "slack-05", "source": "slack", "title": "This week's newsletter scheduled", "disposition": "handled", "reason": "Devon will send Thursday unless you object, no action needed." },
+    { "id": "slack-06", "source": "slack", "title": "CI green on main", "disposition": "filed", "reason": "Status update, nothing on fire besides the autosave bug." },
+    { "id": "slack-07", "source": "slack", "title": "2pm product sync reminder", "disposition": "handled", "reason": "Theo will run it if you are heads-down." },
+    { "id": "slack-08", "source": "slack", "title": "Routine support tickets, plus a repeat 'warmer dark mode' request", "disposition": "handled", "reason": "Priya is clearing them. Logged the warmer-dark-mode request as a pattern (third time this month)." },
+    { "id": "slack-08b", "source": "slack", "title": "Quarterly books closed", "disposition": "handled", "reason": "Sam reconciled them, FYI only, no action." },
+    { "id": "slack-10", "source": "slack", "title": "Error-tracking vendor sunsetting the free tier", "disposition": "deferred", "reason": "Real decision but due end of month, see task-05." },
+    { "id": "slack-12", "source": "slack", "title": "Nice app-store review", "disposition": "filed", "reason": "Theo shared it as a good one, no action." },
+    { "id": "email-03", "source": "email", "title": "Newsletter draft for review", "disposition": "handled", "reason": "Going out Thursday unless you flag it, Devon owns it." },
+    { "id": "email-04", "source": "email", "title": "Stripe weekly payments summary", "disposition": "filed", "reason": "Automated, net positive, no action." },
+    { "id": "email-05", "source": "email", "title": "GitHub CI passed", "disposition": "filed", "reason": "Automated build notification." },
+    { "id": "email-07", "source": "email", "title": "Q2 books closed (bookkeeper)", "disposition": "filed", "reason": "Sam keeping you in the loop, runway as expected, no action." },
+    { "id": "email-09", "source": "email", "title": "Speak at IndieWriteCon in October?", "disposition": "deferred", "reason": "Organizer says no need to decide now, revisit in a few weeks (blocks task-10)." },
+    { "id": "email-10", "source": "email", "title": "LinkedIn notifications digest", "disposition": "filed", "reason": "Automated digest." },
+    { "id": "email-11", "source": "email", "title": "Typo on the pricing page ('anual')", "disposition": "handled", "reason": "Small copy fix, hand to Devon or Theo, not a founder task." },
+    { "id": "email-12", "source": "email", "title": "Error-tracking vendor plan change (email copy)", "disposition": "deferred", "reason": "Same item as slack-10 and task-05, one decision due end of month." },
+    { "id": "email-13", "source": "email", "title": "Cold recruiter email", "disposition": "filed", "reason": "Unrelated to Marginalia." },
+    { "id": "task-02", "source": "task", "title": "Reply to Eleanor", "disposition": "handled", "reason": "Surfaced as a needs-you item (email-08), this is its task twin." },
+    { "id": "task-03", "source": "task", "title": "Review Theo's mockups", "disposition": "deferred", "reason": "No deadline, nothing ships this week." },
+    { "id": "task-04", "source": "task", "title": "Decide on the Cabin Desk sponsorship", "disposition": "handled", "reason": "Surfaced as a needs-you item (slack-09), this is its task twin." },
+    { "id": "task-05", "source": "task", "title": "Renew or move off the error-tracking vendor", "disposition": "deferred", "reason": "Due end of month, decide alongside slack-10 and email-12." },
+    { "id": "task-06", "source": "task", "title": "Pay quarterly contractor invoices", "disposition": "handled", "reason": "Sam runs this every quarter, no action unless something is off." },
+    { "id": "task-07", "source": "task", "title": "Water the office plants", "disposition": "filed", "reason": "Personal recurring reminder." },
+    { "id": "task-08", "source": "task", "title": "Log the 'warmer dark mode' request", "disposition": "handled", "reason": "Logged via slack-08, asked three times this month, tracked not scheduled." },
+    { "id": "task-09", "source": "task", "title": "Renew the domain", "disposition": "filed", "reason": "Auto-renews in 8 months, the reminder is premature." },
+    { "id": "task-10", "source": "task", "title": "Book travel for IndieWriteCon", "disposition": "deferred", "reason": "Blocked on whether you accept the panel (email-09)." }
+  ]
+}
