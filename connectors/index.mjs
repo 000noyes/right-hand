@@ -4,9 +4,11 @@
 // Tier 3 (real accounts) stays default OFF and is never connected by the agent.
 
 import * as synthetic from './synthetic.mjs';
+import * as files from './files.mjs';
 
 export const connectors = {
   [synthetic.meta.id]: synthetic,
+  [files.meta.id]: files,
 };
 
 /** @returns {{id: string, tier: number, description: string}[]} */

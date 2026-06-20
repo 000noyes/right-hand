@@ -18,3 +18,7 @@ briefs/*.brief.md
 # config that may name real connectors stay local. config.example.json IS tracked.
 /config.json
 /briefs/*.items.json
+
+# Tier-1 real exports the user drops in. The committed test fixtures under
+# test/fixtures/ are synthetic and stay tracked; only the live input dir is local.
+/input/
