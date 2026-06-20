@@ -12,3 +12,9 @@ briefs/*.brief.json
 briefs/*.brief.md
 !briefs/sample*.brief.json
 !briefs/sample*.brief.md
+
+# Real data and credentials: local-first, never committed (see the threat model).
+# The ingest->judgment artifact (a normalized real stream) and a real runtime
+# config that may name real connectors stay local. config.example.json IS tracked.
+/config.json
+/briefs/*.items.json
