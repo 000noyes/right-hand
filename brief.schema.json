@@ -21,7 +21,7 @@
       "type": "array",
       "description": "The 5 to 7 items that genuinely need the person, ordered most-pressing first.",
       "minItems": 1,
-      "maxItems": 9,
+      "maxItems": 7,
       "items": {
         "type": "object",
         "required": ["id", "source", "title", "why_you", "recommended_call", "context"],
