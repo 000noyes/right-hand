@@ -84,7 +84,22 @@ and `--connectors a,b` override.
    handled/deferred/filed item with its one-line reason. Nothing is hidden; the buffer is auditable.
 
 9. **Render** to markdown: `node lib/render.mjs briefs/<name>.brief.json`. Write both the `.json` and
-   the rendered `.md`.
+   the rendered `.md`. Optionally chart it: `node bin/right-hand-viz.mjs briefs/<name>.brief.json`
+   regenerates the accessible `viz/` harness off the brief's own numbers.
+
+Include the optional `value` block in the brief so every run states what it saved and what it will
+never take: `computeValue(brief, { manifest, humanKept })` in `lib/value.mjs` returns
+`items_ingested`, `items_triaged`, `minutes_returned`, and `human_kept` (the founder's 70/30 line from
+`profile.md`). This is the quantify-the-value-and-name-the-human-kept-30% step.
+
+## Cadence (optional, opt-in)
+
+`bin/right-hand-daily.sh` reads the enabled connectors and writes the normalized stream to
+`briefs/<date>.items.json`. It ONLY reads sources and writes that one file; it never sends or acts.
+Schedule it with cron if you want a daily rhythm (the runner never schedules itself). The agent then
+produces the judged brief from that file. This is the 30/60/90 ladder in practice: Month 1 shadow and
+offload (Tier 0 to 1, the memory floor), Month 3 automate the recurring (richer memory, the learn
+loop, this cadence), Month 6 own it end to end, still read-never-write.
 
 ## Honesty rules baked in
 
