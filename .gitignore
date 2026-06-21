@@ -22,3 +22,10 @@ briefs/*.brief.md
 # Tier-1 real exports the user drops in. The committed test fixtures under
 # test/fixtures/ are synthetic and stay tracked; only the live input dir is local.
 /input/
+
+# Per-founder memory: local-first, never committed. Only the synthetic demo
+# founder (marginalia) is tracked, and even its decision log stays local if it
+# grows real. New real founders under founders/ stay on the machine.
+/founders/*
+!/founders/marginalia
+/founders/marginalia/decisions.jsonl

@@ -1,0 +1,5 @@
+{"id":"slack-09","source":"slack","title":"Sponsor The Cabin Desk newsletter?","disposition":"handled","date":"2026-06-19"}
+{"id":"slack-20","source":"slack","title":"Sponsor a podcast for one episode?","disposition":"handled","date":"2026-06-12"}
+{"id":"task-01","source":"task","title":"Ship the autosave hotfix today?","disposition":"needs_you","date":"2026-06-19"}
+this line is corrupt and must be skipped, not crash the parse
+{"id":"email-09","source":"email","title":"Speak at a conference panel in the fall?","disposition":"deferred","date":"2026-06-05"}
