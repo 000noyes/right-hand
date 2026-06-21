@@ -2,7 +2,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://github.com/right-hand/brief.schema.json",
   "title": "Daily brief",
-  "description": "The output contract of the right-hand skill. One day's stream, triaged into the few items that need a person plus a ledger of everything else. Any renderer (web page, terminal, tablet) reads this same shape. Evolution is additive and optional only: every field beyond the original four required keys is optional, so older briefs (and the two committed samples) keep validating unchanged.",
+  "description": "The output contract of the right-hand skill. One day's stream, triaged into the few items that need a person plus a ledger of everything else. The brief is a spoken artifact: a 10-minute morning walk-through the founder could have read aloud to them, so each needs_you item carries a prose walkthrough written to be read aloud, not a set of labelled fields. Any renderer (web page, terminal, tablet) reads this same shape.",
   "type": "object",
   "required": ["date", "stream_count", "needs_you", "ledger"],
   "additionalProperties": false,
@@ -52,20 +52,14 @@
       "maxItems": 7,
       "items": {
         "type": "object",
-        "required": ["id", "source", "title", "why_you", "recommended_call", "context"],
+        "required": ["id", "source", "title", "walkthrough", "recommended_call"],
         "additionalProperties": false,
         "properties": {
           "id": { "type": "string", "description": "Stable id of the source item." },
           "source": { "type": "string", "enum": ["slack", "email", "task", "calendar"] },
-          "title": { "type": "string", "description": "One-line subject of the item." },
-          "why_you": { "type": "string", "description": "One line on why this needs the person and not the buffer." },
-          "recommended_call": { "type": "string", "description": "The recommended decision or reply, stated plainly. A recommendation, not an action taken." },
-          "context": {
-            "type": "array",
-            "description": "The context already pulled so the person can decide fast: the prior thread, the relevant doc, the earlier decision.",
-            "items": { "type": "string" },
-            "minItems": 1
-          },
+          "title": { "type": "string", "description": "The spoken headline for this item: the situation in a few words, said the way you would open it out loud." },
+          "walkthrough": { "type": "string", "description": "The spoken brief for this item: a short paragraph of plain prose (two to four sentences) written to be read aloud. It gives the situation, why it needs the person and not the buffer, and the context already pulled, woven together. No labels, no bullets, no source ids." },
+          "recommended_call": { "type": "string", "description": "The recommended decision or reply, stated plainly so the person can make a fast call. A recommendation, not an action taken." },
           "thread": { "type": "string", "description": "Optional. Prior messages in the same thread, pulled at ingestion time." },
           "links": {
             "type": "array",

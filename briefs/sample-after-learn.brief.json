@@ -5,78 +5,44 @@
     {
       "id": "task-01",
       "source": "task",
-      "title": "Ship the autosave hotfix today, or hold for the release train?",
-      "why_you": "Users are losing words and only you can accept the risk of shipping outside the normal review window.",
-      "recommended_call": "Ship it today. The data-loss reports are the kind of thing that quietly ends trust in a writing app, and Nadia says the fix is small. Tell her to push it and you will take the heat if anything regresses.",
-      "context": [
-        "Priya (slack-01): a beta user since the first 100 lost about 2,000 words across three sessions, and others in Discord say the autosave spinner hangs for them too.",
-        "Nadia (slack-02): confirmed, the debounce timer does not fire when the tab loses focus, so a save queued right before a switch never lands. Fix is in a branch, small.",
-        "Nadia is asking you specifically whether to skip the review window or wait for tomorrow's release train.",
-        "This is the same autosave the whole product promise rests on."
-      ]
+      "title": "The autosave is losing people's words",
+      "walkthrough": "A beta user from your first hundred lost about two thousand words across three sessions, and others say the save spinner hangs for them too. Nadia found the cause. The save does not fire when a tab loses focus, so anything queued right before you switch away never lands, and she has a small fix ready in a branch. She is asking you specifically whether to skip the review window and ship today or wait for tomorrow's release train. This is the same autosave the whole product promise rests on, so the risk is yours to weigh.",
+      "recommended_call": "Ship it today. The data-loss reports are the kind of thing that quietly ends trust in a writing app, and Nadia says the fix is small. Tell her to push it and you will take the heat if anything regresses."
     },
     {
       "id": "email-08",
       "source": "email",
-      "title": "Eleanor, a first-100 paying user, is cancelling over the removed typewriter sound",
-      "why_you": "She is one of your earliest public fans and she asked for you by writing in, not for support. A templated reply would cost more than the subscription.",
-      "recommended_call": "Reply yourself, short and warm, today. Thank her for telling you, say the sound mattered to people and you are looking at bringing it back as an option. Do not over-promise a date.",
-      "context": [
-        "Eleanor V. (email-08, slack-11): with you since almost the beginning, has told every writer she knows about Marginalia, very public fan.",
-        "Cancelling because the last release removed the typewriter-sound setting, which was her trigger to sit down and write. She says she is sad, not angry.",
-        "Priya flagged it specifically because it wants a human, not a macro.",
-        "The warmer-dark-mode request (slack-08) shows users are attached to these small sensory settings, so this is a pattern worth hearing."
-      ]
+      "title": "Eleanor is cancelling, and she wrote to you",
+      "walkthrough": "Eleanor has been with you since almost the beginning and has told every writer she knows about Marginalia. She is cancelling because the last release removed the typewriter-sound setting, which was her cue to sit down and write, and she says she is sad, not angry. She wrote in to you herself rather than to support, so a templated reply would cost more than her subscription. There is a pattern here worth hearing, too. The warmer dark mode request is climbing for the same reason; people are attached to these small sensory settings.",
+      "recommended_call": "Reply yourself, short and warm, today. Thank her for telling you, say the sound mattered to people and you are looking at bringing it back as an option. Do not over-promise a date."
     },
     {
       "id": "slack-04",
       "source": "slack",
-      "title": "Discord conflict between two top members over the import feature",
-      "why_you": "Two of your most active members are fighting in public about whether you are selling out. Only your voice settles where the company actually stands.",
-      "recommended_call": "Post a short, calm note in the main channel today about why the import feature exists and what you will and will not do to the product. Name the value, not the referee. Let Priya keep moderating the tone.",
-      "context": [
-        "Priya (slack-04): @inkwellmoot and @serif_and_sans, two of your most active members, are arguing in the main channel about the import feature, and it is making other people uncomfortable.",
-        "Priya can keep moderating but thinks a word from you on where you stand would cool it faster than her playing referee.",
-        "This is a values call about the product's direction, which is yours to make."
-      ]
+      "title": "Two top members are fighting over the import feature",
+      "walkthrough": "Two of your most active members, inkwellmoot and serif and sans, are arguing in the main channel about the import feature and whether you are selling out, and it is making other people uncomfortable. Priya can keep moderating the tone, but she thinks a word from you on where you actually stand would cool it faster than her playing referee. This is a values call about the product's direction, which is yours to make.",
+      "recommended_call": "Post a short, calm note in the main channel today about why the import feature exists and what you will and will not do to the product. Name the value, not the referee. Let Priya keep moderating the tone."
     },
     {
       "id": "email-06",
       "source": "email",
-      "title": "Priti (contract engineer) wants a full-time offer",
-      "why_you": "A new salary in a five-person company is a money and team commitment only you can make.",
-      "recommended_call": "Take the call with Nadia this week. If the runway Sam just confirmed supports it, lean yes, it takes on-call off Nadia and Priti is already proven. Decide on headcount before the partnership talk, since both pull on the same capacity.",
-      "context": [
-        "Nadia (email-06): Priti has been the contract backend engineer for three months, the team likes her, she would take a full-time offer, and it would take the on-call weight off Nadia.",
-        "It commits the company to another salary. Nadia did not want to move without you.",
-        "Sam (email-07, slack-08b) just confirmed runway and burn are where you expected, so the money picture is current.",
-        "Related to the Loomhouse partnership below: both decisions compete for the same small team's time."
-      ]
+      "title": "A full-time offer for Priti",
+      "walkthrough": "Nadia wants to make Priti, your contract backend engineer of three months, a full-time offer. The team likes her, she is already proven, and it would take the on-call weight off Nadia, but it commits a five-person company to another salary, so Nadia did not want to move without you. Sam just confirmed runway and burn are where you expected, so the money picture is current. Keep it next to the Loomhouse conversation below, since both pull on the same small team's capacity.",
+      "recommended_call": "Take the call with Nadia this week. If the runway Sam just confirmed supports it, lean yes, it takes on-call off Nadia and Priti is already proven. Decide on headcount before the partnership talk, since both pull on the same capacity."
     },
     {
       "id": "email-02",
       "source": "email",
-      "title": "Loomhouse wants to talk integration (a real distribution channel)",
-      "why_you": "They asked for whoever owns the roadmap, which is you, and it trades a big channel against a lot of integration work.",
-      "recommended_call": "Take an exploratory call, but do not commit scope yet. Hear what they actually want before you weigh it against the autosave work and the hire. Frame it to yourself as discovery, not a yes.",
-      "context": [
-        "Cassie at Loomhouse (email-02, forwarded by Priya): a writing community with a few hundred thousand members wants their members to open and edit Marginalia documents inside Loomhouse.",
-        "Could be a real distribution channel, could also be a lot of integration work for a small team.",
-        "They explicitly asked for a call with whoever owns the roadmap.",
-        "Weigh against the open hire (email-06): your team's capacity is the constraint, not the opportunity."
-      ]
+      "title": "Loomhouse wants to talk integration",
+      "walkthrough": "Cassie at Loomhouse, a writing community with a few hundred thousand members, wants their members to open and edit Marginalia documents inside Loomhouse, and Priya forwarded it to you. It could be a real distribution channel, or it could be a lot of integration work for a small team, and they asked specifically for whoever owns the roadmap, which is you. Weigh it against the Priti hire above, because the real constraint is your team's capacity rather than the size of the opportunity.",
+      "recommended_call": "Take an exploratory call, but do not commit scope yet. Hear what they actually want before you weigh it against the autosave work and the hire. Frame it to yourself as discovery, not a yes."
     },
     {
       "id": "email-01",
       "source": "email",
-      "title": "Press interview request, filing Thursday",
-      "why_you": "It is your voice and your story, and it has a hard deadline this week.",
-      "recommended_call": "Say yes and grab a 30-minute slot before Thursday. Free press in the exact audience you want, and the timing forces it to the top of the week.",
-      "context": [
-        "Jordan Hale (email-01) writes a newsletter about tools for writers, is featuring the most interesting small studios, and has Marginalia on the short list.",
-        "Filing Friday, so the interview has to happen before Thursday.",
-        "This is reach you cannot buy, in your exact audience."
-      ]
+      "title": "A press interview, filing Thursday",
+      "walkthrough": "Jordan Hale writes a newsletter about tools for writers and is featuring the most interesting small studios, with Marginalia on the short list. It files Friday, so the interview has to happen before Thursday. This is your voice and your story, and it is reach you cannot buy in exactly the audience you want.",
+      "recommended_call": "Say yes and grab a 30-minute slot before Thursday. Free press in the exact audience you want, and the timing forces it to the top of the week."
     }
   ],
   "ledger": [

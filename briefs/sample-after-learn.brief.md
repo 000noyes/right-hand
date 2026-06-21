@@ -1,90 +1,51 @@
-# The brief, 2026-06-19
+# Your brief for June 19, 2026
 
-36 items came in. 6 need you. 30 handled, deferred, or filed.
+36 items came in. 6 need you, and I will take them most pressing first. The other 30 are already handled, deferred, or filed; they are folded in at the end if you want them, but you do not need to look.
 
-## What needs you
+## 1. The autosave is losing people's words
 
-### 1. Ship the autosave hotfix today, or hold for the release train?
-*Task*
+A beta user from your first hundred lost about two thousand words across three sessions, and others say the save spinner hangs for them too. Nadia found the cause. The save does not fire when a tab loses focus, so anything queued right before you switch away never lands, and she has a small fix ready in a branch. She is asking you specifically whether to skip the review window and ship today or wait for tomorrow's release train. This is the same autosave the whole product promise rests on, so the risk is yours to weigh.
 
-**Why you:** Users are losing words and only you can accept the risk of shipping outside the normal review window.
+**My call.** Ship it today. The data-loss reports are the kind of thing that quietly ends trust in a writing app, and Nadia says the fix is small. Tell her to push it and you will take the heat if anything regresses.
 
-**Context:**
-- Priya (slack-01): a beta user since the first 100 lost about 2,000 words across three sessions, and others in Discord say the autosave spinner hangs for them too.
-- Nadia (slack-02): confirmed, the debounce timer does not fire when the tab loses focus, so a save queued right before a switch never lands. Fix is in a branch, small.
-- Nadia is asking you specifically whether to skip the review window or wait for tomorrow's release train.
-- This is the same autosave the whole product promise rests on.
+## 2. Eleanor is cancelling, and she wrote to you
 
-**Recommended call:** Ship it today. The data-loss reports are the kind of thing that quietly ends trust in a writing app, and Nadia says the fix is small. Tell her to push it and you will take the heat if anything regresses.
+Eleanor has been with you since almost the beginning and has told every writer she knows about Marginalia. She is cancelling because the last release removed the typewriter-sound setting, which was her cue to sit down and write, and she says she is sad, not angry. She wrote in to you herself rather than to support, so a templated reply would cost more than her subscription. There is a pattern here worth hearing, too. The warmer dark mode request is climbing for the same reason; people are attached to these small sensory settings.
 
-### 2. Eleanor, a first-100 paying user, is cancelling over the removed typewriter sound
-*Email*
+**My call.** Reply yourself, short and warm, today. Thank her for telling you, say the sound mattered to people and you are looking at bringing it back as an option. Do not over-promise a date.
 
-**Why you:** She is one of your earliest public fans and she asked for you by writing in, not for support. A templated reply would cost more than the subscription.
+## 3. Two top members are fighting over the import feature
 
-**Context:**
-- Eleanor V. (email-08, slack-11): with you since almost the beginning, has told every writer she knows about Marginalia, very public fan.
-- Cancelling because the last release removed the typewriter-sound setting, which was her trigger to sit down and write. She says she is sad, not angry.
-- Priya flagged it specifically because it wants a human, not a macro.
-- The warmer-dark-mode request (slack-08) shows users are attached to these small sensory settings, so this is a pattern worth hearing.
+Two of your most active members, inkwellmoot and serif and sans, are arguing in the main channel about the import feature and whether you are selling out, and it is making other people uncomfortable. Priya can keep moderating the tone, but she thinks a word from you on where you actually stand would cool it faster than her playing referee. This is a values call about the product's direction, which is yours to make.
 
-**Recommended call:** Reply yourself, short and warm, today. Thank her for telling you, say the sound mattered to people and you are looking at bringing it back as an option. Do not over-promise a date.
+**My call.** Post a short, calm note in the main channel today about why the import feature exists and what you will and will not do to the product. Name the value, not the referee. Let Priya keep moderating the tone.
 
-### 3. Discord conflict between two top members over the import feature
-*Slack*
+## 4. A full-time offer for Priti
 
-**Why you:** Two of your most active members are fighting in public about whether you are selling out. Only your voice settles where the company actually stands.
+Nadia wants to make Priti, your contract backend engineer of three months, a full-time offer. The team likes her, she is already proven, and it would take the on-call weight off Nadia, but it commits a five-person company to another salary, so Nadia did not want to move without you. Sam just confirmed runway and burn are where you expected, so the money picture is current. Keep it next to the Loomhouse conversation below, since both pull on the same small team's capacity.
 
-**Context:**
-- Priya (slack-04): @inkwellmoot and @serif_and_sans, two of your most active members, are arguing in the main channel about the import feature, and it is making other people uncomfortable.
-- Priya can keep moderating but thinks a word from you on where you stand would cool it faster than her playing referee.
-- This is a values call about the product's direction, which is yours to make.
+**My call.** Take the call with Nadia this week. If the runway Sam just confirmed supports it, lean yes, it takes on-call off Nadia and Priti is already proven. Decide on headcount before the partnership talk, since both pull on the same capacity.
 
-**Recommended call:** Post a short, calm note in the main channel today about why the import feature exists and what you will and will not do to the product. Name the value, not the referee. Let Priya keep moderating the tone.
+## 5. Loomhouse wants to talk integration
 
-### 4. Priti (contract engineer) wants a full-time offer
-*Email*
+Cassie at Loomhouse, a writing community with a few hundred thousand members, wants their members to open and edit Marginalia documents inside Loomhouse, and Priya forwarded it to you. It could be a real distribution channel, or it could be a lot of integration work for a small team, and they asked specifically for whoever owns the roadmap, which is you. Weigh it against the Priti hire above, because the real constraint is your team's capacity rather than the size of the opportunity.
 
-**Why you:** A new salary in a five-person company is a money and team commitment only you can make.
+**My call.** Take an exploratory call, but do not commit scope yet. Hear what they actually want before you weigh it against the autosave work and the hire. Frame it to yourself as discovery, not a yes.
 
-**Context:**
-- Nadia (email-06): Priti has been the contract backend engineer for three months, the team likes her, she would take a full-time offer, and it would take the on-call weight off Nadia.
-- It commits the company to another salary. Nadia did not want to move without you.
-- Sam (email-07, slack-08b) just confirmed runway and burn are where you expected, so the money picture is current.
-- Related to the Loomhouse partnership below: both decisions compete for the same small team's time.
+## 6. A press interview, filing Thursday
 
-**Recommended call:** Take the call with Nadia this week. If the runway Sam just confirmed supports it, lean yes, it takes on-call off Nadia and Priti is already proven. Decide on headcount before the partnership talk, since both pull on the same capacity.
+Jordan Hale writes a newsletter about tools for writers and is featuring the most interesting small studios, with Marginalia on the short list. It files Friday, so the interview has to happen before Thursday. This is your voice and your story, and it is reach you cannot buy in exactly the audience you want.
 
-### 5. Loomhouse wants to talk integration (a real distribution channel)
-*Email*
+**My call.** Say yes and grab a 30-minute slot before Thursday. Free press in the exact audience you want, and the timing forces it to the top of the week.
 
-**Why you:** They asked for whoever owns the roadmap, which is you, and it trades a big channel against a lot of integration work.
+## The rest, already handled
 
-**Context:**
-- Cassie at Loomhouse (email-02, forwarded by Priya): a writing community with a few hundred thousand members wants their members to open and edit Marginalia documents inside Loomhouse.
-- Could be a real distribution channel, could also be a lot of integration work for a small team.
-- They explicitly asked for a call with whoever owns the roadmap.
-- Weigh against the open hire (email-06): your team's capacity is the constraint, not the opportunity.
+The other 30 are done, 14 handled, 7 deferred, 9 filed, each with a one-line reason. You do not need them; they are folded away so you can audit the buffer, not live in it.
 
-**Recommended call:** Take an exploratory call, but do not commit scope yet. Hear what they actually want before you weigh it against the autosave work and the hire. Frame it to yourself as discovery, not a yes.
+<details>
+<summary>Show the 30</summary>
 
-### 6. Press interview request, filing Thursday
-*Email*
-
-**Why you:** It is your voice and your story, and it has a hard deadline this week.
-
-**Context:**
-- Jordan Hale (email-01) writes a newsletter about tools for writers, is featuring the most interesting small studios, and has Marginalia on the short list.
-- Filing Friday, so the interview has to happen before Thursday.
-- This is reach you cannot buy, in your exact audience.
-
-**Recommended call:** Say yes and grab a 30-minute slot before Thursday. Free press in the exact audience you want, and the timing forces it to the top of the week.
-
-## The ledger
-
-The other 30 items, handled so you can trust the buffer without living in it.
-
-### Handled (14)
+**Handled (14)**
 
 - **Sponsor The Cabin Desk (40k-subscriber newsletter)?** (Slack). Under the sponsorship rule you taught (small single-issue spend is Devon's call), handed to Devon to run as a one-issue trial.
 - **Autosave data-loss report from a beta user** (Slack). Priya's report, surfaced as needs-you item 1 (the hotfix decision).
@@ -101,7 +62,7 @@ The other 30 items, handled so you can trust the buffer without living in it.
 - **Pay quarterly contractor invoices** (Task). Sam runs this every quarter, no action unless something is off.
 - **Log the 'warmer dark mode' request** (Task). Logged via slack-08, asked three times this month, tracked not scheduled.
 
-### Deferred (7)
+**Deferred (7)**
 
 - **Focus-mode mockups ready to view** (Slack). Theo says no rush, nothing ships this week.
 - **Error-tracking vendor sunsetting the free tier** (Slack). Real decision but due end of month, see task-05.
@@ -111,7 +72,7 @@ The other 30 items, handled so you can trust the buffer without living in it.
 - **Renew or move off the error-tracking vendor** (Task). Due end of month, decide alongside slack-10 and email-12.
 - **Book travel for IndieWriteCon** (Task). Blocked on whether you accept the panel (email-09).
 
-### Filed (9)
+**Filed (9)**
 
 - **CI green on main** (Slack). Status update, nothing on fire besides the autosave bug.
 - **Nice app-store review** (Slack). Theo shared it as a good one, no action.
@@ -122,3 +83,5 @@ The other 30 items, handled so you can trust the buffer without living in it.
 - **Cold recruiter email** (Email). Unrelated to Marginalia.
 - **Water the office plants** (Task). Personal recurring reminder.
 - **Renew the domain** (Task). Auto-renews in 8 months, the reminder is premature.
+
+</details>

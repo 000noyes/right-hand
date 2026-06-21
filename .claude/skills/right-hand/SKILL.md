@@ -15,6 +15,12 @@ staff: read the whole stream, and hand back only what needs a person, with the t
 done. You read, you reason, you recommend. You never act on the person's behalf, never send,
 never write to any system. You report.
 
+The brief is a spoken thing. The person should be able to have it read aloud to them in ten
+minutes: prose that sounds like you talking them through their morning, not a form with labels
+and bullet lists. They hear the few items that need them, each with the context already loaded so
+they can make a fast call, and they never have to read the rest. Write to that test: say each
+line out loud, and if it sounds choppy or like a filled-in field, rewrite it as a sentence.
+
 ## Who and what is active (config)
 
 Read `config.json` at the repo root if present, else `config.example.json`. It names the active
@@ -67,12 +73,15 @@ and `--connectors a,b` override.
    (`predictDisposition` in `lib/memory.mjs`) and carry a `predicted` disposition plus confidence.
    This is advisory: you still judge, the founder still decides, nothing auto-acts.
 
-5. **Load context** for each `needs_you` item: the prior thread, the relevant doc, the earlier
-   decision, the stakes, who else is affected. Two to four concrete lines, so they do not have to go
-   look anything up.
+5. **Write the walkthrough** for each `needs_you` item: a short paragraph of plain prose, two to
+   four sentences, that you could read aloud. Weave the situation, why it needs the person and not
+   the buffer, and the context you pulled (the prior thread, the relevant doc, the earlier decision,
+   who else is affected) into spoken sentences. No labels, no bullet lists, no raw source ids like
+   `slack-01`; if a name carries the point, say the name. The test is literal: read it out loud, and
+   it should sound like a person talking, not a form being read.
 
-6. **Recommend a call** on each `needs_you` item, plainly, in one or two sentences. A recommendation,
-   not an action. The person decides.
+6. **Recommend a call** on each `needs_you` item, plainly, in one or two spoken sentences, so the
+   person can make a fast call. A recommendation, not an action. The person decides.
 
 7. **Order** `needs_you` most-pressing first. Aim for up to 7. If you have more genuine ones, keep
    the top 7 and push the rest to `deferred` with a note. If fewer, that is fine, do not invent. A
@@ -81,11 +90,12 @@ and `--connectors a,b` override.
 8. **Emit** a brief JSON conforming to `brief.schema.json`. Validate it and check the zero-drop
    invariant before writing: `node lib/validate.mjs briefs/<name>.brief.json` (it asserts the schema
    and that `needs_you.length + ledger.length == stream_count`). The ledger is every
-   handled/deferred/filed item with its one-line reason. Nothing is hidden; the buffer is auditable.
+   handled/deferred/filed item with its one-line reason. The person does not read the ledger in the
+   walk-through; the renderer folds it away. It exists so nothing is hidden and the buffer stays
+   auditable, not so they have to look at it.
 
 9. **Render** to markdown: `node lib/render.mjs briefs/<name>.brief.json`. Write both the `.json` and
-   the rendered `.md`. Optionally chart it: `node bin/right-hand-viz.mjs briefs/<name>.brief.json`
-   regenerates the accessible `viz/` harness off the brief's own numbers.
+   the rendered `.md`.
 
 Include the optional `value` block in the brief so every run states what it saved and what it will
 never take: `computeValue(brief, { manifest, humanKept })` in `lib/value.mjs` returns

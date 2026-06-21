@@ -25,8 +25,5 @@ and nothing else.
 What this day exercises in the rest of the tool, all off these invented files:
 - **Per-founder memory:** [`../founders/marginalia/`](../founders/marginalia/) holds this founder's
   profile, people, entities, and the one rule they taught (small sponsorships are Devon's call).
-- **The brief, charted:** [`../viz/index.html`](../viz/index.html) renders the triage funnel and the
-  brief history off the committed sample briefs' own numbers. Regenerate it with
-  `node bin/right-hand-viz.mjs`.
 - **The compounding loop:** `node bin/right-hand-eval.mjs` shows the false-needs_you rate falling as
   memory learns this founder.

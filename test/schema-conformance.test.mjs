@@ -1,10 +1,10 @@
 // Schema conformance + the F1 zero-drop invariant.
 //
-// The two committed sample briefs are byte-locked to the held application page.
-// This test is the regression guard that proves they still validate, unchanged,
-// against the evolved schema. It also exercises the constraints that matter:
-// count bounds, required fields, the relaxed minItems:0 (quiet day), and the
-// F1 equation needs_you.length + ledger.length === stream_count.
+// The two committed sample briefs are the canonical demo output. This test is
+// the regression guard that proves they validate against the schema. It also
+// exercises the constraints that matter: count bounds, required fields, the
+// relaxed minItems:0 (quiet day), and the F1 equation
+// needs_you.length + ledger.length === stream_count.
 
 import { test } from 'node:test';
 import assert from 'node:assert/strict';

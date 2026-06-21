@@ -19,7 +19,7 @@ connectors (read-only)  ->  one normalized stream  ->  classify every item, hono
 
 - **Real:** the engine and the loop. The tool genuinely ingests a stream, classifies each item,
   loads context on the ones that need a human, drafts a recommended call, renders a brief plus a
-  ledger plus a chart, and accounts for every single item so nothing is silently dropped. The
+  ledger, and accounts for every single item so nothing is silently dropped. The
   `--learn` pass genuinely turns your corrections into per-founder memory the next run honors, and
   you can watch the false-needs-you rate fall as it learns.
 - **Demo:** the sample day in [`demo/`](demo/) is invented. Marginalia is a fictional writing-app
@@ -95,13 +95,11 @@ correction updates the founder's rules (with an audit trail and conflict resolut
 one becomes a schema or renderer constraint, a voice one updates the register note. The loop visibly
 compounds: `node bin/right-hand-eval.mjs` reports the false-needs-you rate falling as memory grows.
 
-### The brief, charted
+### The brief, rendered
 
-[`lib/render.mjs`](lib/render.mjs) renders the brief to markdown; [`lib/render-svg.mjs`](lib/render-svg.mjs)
-draws a triage funnel and a small-multiples history, both off the brief's own committed numbers.
-`node bin/right-hand-viz.mjs` regenerates the self-hosted, accessible [`viz/`](viz/) harness (no CDN,
-no JavaScript required to read it, dark mode, reduced-motion, print, AA contrast). Every chart names
-its in-repo data source and refuses to plot a number that is not in the brief.
+[`lib/render.mjs`](lib/render.mjs) renders the brief to markdown: an answer-first morning memo, the
+few items that need you (each with its context and a recommended call), then a ledger of everything
+else with a one-line reason. The JSON is the contract, so the same brief renders to any surface.
 
 ### The proof layer
 
