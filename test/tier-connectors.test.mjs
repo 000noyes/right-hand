@@ -70,9 +70,12 @@ test('calendar (Tier 3) reads via injected fetch, source calendar, passes the ki
 });
 
 test('every Tier-3 connector is default OFF: no token throws, never silently connects', async () => {
-  await assert.rejects(() => gmail.read({ fetch: fakeFetch }), /default OFF|token/);
-  await assert.rejects(() => slack.read({ fetch: fakeFetch }), /default OFF|token/);
-  await assert.rejects(() => calendar.read({ fetch: fakeFetch }), /default OFF|token/);
+  // tokensDir points at a path with no token file, so loadToken throws the
+  // default-OFF error rather than the run picking up a stray local token.
+  const noTokens = '/tmp/right-hand-no-tokens-xyz';
+  await assert.rejects(() => gmail.read({ fetch: fakeFetch, tokensDir: noTokens }), /default OFF|token/);
+  await assert.rejects(() => slack.read({ fetch: fakeFetch, tokensDir: noTokens }), /default OFF|token/);
+  await assert.rejects(() => calendar.read({ fetch: fakeFetch, tokensDir: noTokens }), /default OFF|token/);
 });
 
 test('Tier-3 connectors request read-only scopes only (no write/send scope)', () => {

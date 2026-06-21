@@ -3,6 +3,8 @@
 // connected by the agent, read-only scopes only, GET requests only, fetch
 // injectable for fixture tests.
 
+import { loadToken } from '../lib/tokens.mjs';
+
 const API = 'https://slack.com/api/conversations.history';
 
 export const meta = {
@@ -18,10 +20,8 @@ export const meta = {
  * @returns {Promise<object[]>}
  */
 export async function read(config = {}) {
-  const token = config.token;
-  if (!token) {
-    throw new Error('slack: default OFF; requires an operator-provided read-only token (config.token). The agent never connects an account.');
-  }
+  // Default OFF: injected token (tests) or the operator's 0600 token store.
+  const token = config.token || loadToken('slack', { tokensDir: config.tokensDir });
   const doFetch = config.fetch || globalThis.fetch;
   const channel = config.channel || '';
   const limit = config.limit || 50;

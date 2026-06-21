@@ -12,7 +12,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { renderFunnelSvg, renderHistorySvg, funnelData } from '../lib/render-svg.mjs';
-import { assertNoDashes } from '../lib/text.mjs';
+import { assertNoDashes, esc } from '../lib/text.mjs';
 
 /**
  * Build the harness HTML. Pure (no fs), so it is testable.
@@ -89,10 +89,6 @@ export function buildVizHtml(funnelBrief, briefs, meta = { sources: [] }) {
 </html>
 `;
   return assertNoDashes(html, 'viz harness');
-}
-
-function esc(s) {
-  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
 
 // CLI

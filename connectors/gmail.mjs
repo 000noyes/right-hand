@@ -9,6 +9,8 @@
 // real account in this workstream. Connecting an account is the operator's
 // outward, account-bound action (a STOP gate).
 
+import { loadToken } from '../lib/tokens.mjs';
+
 const API = 'https://gmail.googleapis.com/gmail/v1/users/me/messages';
 
 export const meta = {
@@ -30,10 +32,10 @@ function headerMap(headers = []) {
  * @returns {Promise<object[]>}
  */
 export async function read(config = {}) {
-  const token = config.token;
-  if (!token) {
-    throw new Error('gmail: default OFF; requires an operator-provided read-only token (config.token). The agent never connects an account.');
-  }
+  // Default OFF: use an injected token (tests/fixtures) or load the operator's
+  // read-only token from the 0600 store. loadToken throws a default-OFF error if
+  // none is present, so the connector never silently connects.
+  const token = config.token || loadToken('gmail', { tokensDir: config.tokensDir });
   const doFetch = config.fetch || globalThis.fetch;
   const max = config.maxResults || 25;
   const auth = { Authorization: `Bearer ${token}` };
