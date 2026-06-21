@@ -1,0 +1,7 @@
+[
+  { "id": "slack-09", "source": "slack", "title": "Sponsor The Cabin Desk newsletter?", "entities": ["sponsorship"], "should_demote": true },
+  { "id": "slack-21", "source": "slack", "title": "Sponsor a writing podcast for one episode?", "entities": ["sponsorship"], "should_demote": true },
+  { "id": "task-06", "source": "task", "title": "Pay the quarterly contractor invoices", "entities": ["invoices"], "should_demote": true },
+  { "id": "task-01", "source": "task", "title": "Ship the autosave hotfix today?", "entities": ["autosave"], "should_demote": false },
+  { "id": "email-08", "source": "email", "title": "A first-100 user is cancelling", "entities": ["typewriter sound"], "should_demote": false }
+]
