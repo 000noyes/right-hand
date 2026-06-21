@@ -1,0 +1,6 @@
+{
+  "items": [
+    { "id": "ev1", "summary": "Press interview with Jordan Hale", "start": { "dateTime": "2026-06-18T15:00:00Z" }, "description": "30 minutes, files Thursday." },
+    { "id": "ev2", "summary": "Weekly product sync", "start": { "dateTime": "2026-06-16T14:00:00Z" }, "description": "Theo runs it if you are heads-down." }
+  ]
+}

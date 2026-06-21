@@ -1,0 +1,11 @@
+{
+  "id": "m1",
+  "snippet": "Three writing sessions did not autosave and I lost about 2,000 words.",
+  "payload": {
+    "headers": [
+      { "name": "From", "value": "Bramble Writes <bramble@example.com>" },
+      { "name": "Subject", "value": "Lost my words again" },
+      { "name": "Date", "value": "Mon, 16 Jun 2026 09:00:00 +0000" }
+    ]
+  }
+}

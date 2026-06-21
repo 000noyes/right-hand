@@ -29,3 +29,7 @@ briefs/*.brief.md
 /founders/*
 !/founders/marginalia
 /founders/marginalia/decisions.jsonl
+
+# Tier-3 read-only OAuth tokens, never committed (0600 local files only).
+/.tokens/
+*.token

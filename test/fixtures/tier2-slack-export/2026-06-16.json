@@ -1,0 +1,4 @@
+[
+  { "ts": "1718539200.000100", "user": "Priya", "channel": "#support", "text": "Beta user lost about 2,000 words to the autosave bug again." },
+  { "ts": "1718542800.000200", "user": "Nadia", "channel": "#eng", "text": "Fix is in a branch. Hotfix today or wait for the release train? Your call." }
+]

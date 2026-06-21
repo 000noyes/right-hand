@@ -5,10 +5,21 @@
 
 import * as synthetic from './synthetic.mjs';
 import * as files from './files.mjs';
+import * as slackExport from './slack-export.mjs';
+import * as gmail from './gmail.mjs';
+import * as slack from './slack.mjs';
+import * as calendar from './calendar.mjs';
 
+// All connectors are registered (listable) but only Tier 0 is enabled by
+// default. Tiers 2 and 3 stay OFF until the operator names them and (for Tier 3)
+// provides a read-only token; the agent never connects a real account.
 export const connectors = {
   [synthetic.meta.id]: synthetic,
   [files.meta.id]: files,
+  [slackExport.meta.id]: slackExport,
+  [gmail.meta.id]: gmail,
+  [slack.meta.id]: slack,
+  [calendar.meta.id]: calendar,
 };
 
 /** @returns {{id: string, tier: number, description: string}[]} */

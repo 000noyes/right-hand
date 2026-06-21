@@ -38,10 +38,12 @@ export async function assertConnectorConformance(connector, config = {}) {
     assert.equal(connector[name], undefined, `connector must NOT export a write method ("${name}")`);
   }
 
-  // 3. Read must not mutate the config it is handed.
-  const frozenProbe = JSON.parse(JSON.stringify(config));
+  // 3. Read must not mutate the config it is handed. Compare the serializable
+  // projection so an injected fetch (a function) does not break the check.
+  const proj = (o) => JSON.stringify(o, (k, v) => (typeof v === 'function' ? '[fn]' : v));
+  const before = proj(config);
   const items = await connector.read(config);
-  assert.deepEqual(config, frozenProbe, 'read() must not mutate its config (read-only)');
+  assert.equal(proj(config), before, 'read() must not mutate its config (read-only)');
 
   // 4. The output is the normalized item shape.
   assert.ok(Array.isArray(items), 'read() must return an array of items');

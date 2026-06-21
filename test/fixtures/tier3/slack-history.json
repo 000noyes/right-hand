@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "messages": [
+    { "ts": "1718539200.000300", "user": "U123", "text": "Discord conflict between two top members over the import feature." },
+    { "ts": "1718545800.000400", "user": "U456", "text": "A 40k-subscriber newsletter asked if we would sponsor. Out of my budget." }
+  ]
+}

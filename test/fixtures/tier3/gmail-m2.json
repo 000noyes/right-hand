@@ -1,0 +1,11 @@
+{
+  "id": "m2",
+  "snippet": "We would love our members to open and edit your documents inside Loomhouse.",
+  "payload": {
+    "headers": [
+      { "name": "From", "value": "Cassie at Loomhouse <cassie@loomhouse.example>" },
+      { "name": "Subject", "value": "partnership idea" },
+      { "name": "Date", "value": "Mon, 16 Jun 2026 11:00:00 +0000" }
+    ]
+  }
+}
