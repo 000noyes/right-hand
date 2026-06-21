@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>right-hand: the brief, charted</title>
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1a1a1a; --muted: #595959; --accent: #1f6f3f;
+    --rule: #cfcfcf; --maxw: 760px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14110e; --fg: #f2efe9; --muted: #b9b2a7; --accent: #6fcf97; --rule: #3a352e; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+    line-height: 1.55; font-size: 18px;
+  }
+  main { max-width: var(--maxw); margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-size: 1.9rem; margin: 0 0 .25rem; }
+  .finding { font-size: 1.25rem; color: var(--fg); margin: 0 0 2rem; }
+  figure { margin: 2.5rem 0; }
+  figure svg { max-width: 100%; height: auto; display: block; }
+  figcaption { color: var(--muted); font-size: .9rem; margin-top: .5rem; }
+  a.skip {
+    position: absolute; left: -999px; top: 0; background: var(--accent); color: #fff;
+    padding: .5rem .75rem; border-radius: 4px;
+  }
+  a.skip:focus { left: .5rem; top: .5rem; }
+  a { color: var(--accent); }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  @media print {
+    body { background: #fff; color: #000; font-size: 12pt; }
+    a.skip { display: none; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+  <h1>The brief, charted</h1>
+  <p class="finding">36 came in, 6 need you. The point of the morning brief is the few that need you; the rest is handled and auditable.</p>
+
+  <figure>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 282" width="640" height="282" role="img" aria-labelledby="rh-funnel-title rh-funnel-desc">
+  <title id="rh-funnel-title">Triage funnel: 36 came in, 6 need you.</title>
+  <desc id="rh-funnel-desc">36 came in, 6 need you. Of the ledger: 14 handled, 7 deferred, 9 filed.</desc>
+  <rect x="0" y="0" width="640" height="282" fill="#ffffff"/>
+  <text x="158" y="36" text-anchor="end" font-size="20" font-weight="700" fill="#1a1a1a">The brief, 2026-06-19</text>
+  <text x="170" y="36" font-size="16" fill="#595959">36 came in, 6 need you.</text>
+  <text x="158" y="94" text-anchor="end" font-size="15" fill="#1a1a1a">Came in</text>
+  <rect x="170" y="70" width="440.0" height="36" rx="4" fill="#595959"/>
+  <text x="180" y="94" font-size="15" font-weight="600" fill="#ffffff">36</text>
+  <text x="158" y="148" text-anchor="end" font-size="15" fill="#1a1a1a">Need you</text>
+  <rect x="170" y="124" width="73.3" height="36" rx="4" fill="#1f6f3f"/>
+  <text x="180" y="148" font-size="15" font-weight="600" fill="#ffffff">6</text>
+  <text x="158" y="202" text-anchor="end" font-size="15" fill="#1a1a1a">Handled, deferred, filed</text>
+  <rect x="170" y="178" width="366.7" height="36" rx="4" fill="#cfcfcf"/>
+  <text x="180" y="202" font-size="15" font-weight="600" fill="#1a1a1a">30</text>
+  <text x="158" y="262" text-anchor="end" font-size="13" fill="#595959">Of the ledger: 14 handled, 7 deferred, 9 filed.</text>
+</svg>
+
+    <figcaption>The triage funnel, off the brief's own committed numbers. Source data: briefs/sample.brief.json, briefs/sample-after-learn.brief.json (committed, synthetic). Regenerate: node bin/right-hand-viz.mjs</figcaption>
+  </figure>
+
+  <figure>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 308 220" width="308" height="220" role="img" aria-labelledby="rh-hist-title rh-hist-desc">
+  <title id="rh-hist-title">Brief history: came in (gray) and need you (green) per day</title>
+  <desc id="rh-hist-desc">Small multiples on a shared scale. The need-you bar trends down as memory learns the founder.</desc>
+  <rect x="0" y="0" width="308" height="220" fill="#ffffff"/>
+  <text x="24" y="26" font-size="16" font-weight="700" fill="#1a1a1a">What came in, and what needed you</text>
+  <g transform="translate(24,0)">
+    <rect x="20" y="40" width="34" height="100.0" fill="#cfcfcf"/>
+    <rect x="58" y="120.55555555555556" width="34" height="19.4" fill="#1f6f3f"/>
+    <text x="37" y="34" text-anchor="middle" font-size="13" fill="#1a1a1a">36</text>
+    <text x="75" y="114.55555555555556" text-anchor="middle" font-size="13" font-weight="600" fill="#1a1a1a">7</text>
+    <text x="56" y="158" text-anchor="middle" font-size="11" fill="#595959">2026-06-19</text>
+  </g>
+  <g transform="translate(154,0)">
+    <rect x="20" y="40" width="34" height="100.0" fill="#cfcfcf"/>
+    <rect x="58" y="123.33333333333334" width="34" height="16.7" fill="#1f6f3f"/>
+    <text x="37" y="34" text-anchor="middle" font-size="13" fill="#1a1a1a">36</text>
+    <text x="75" y="117.33333333333334" text-anchor="middle" font-size="13" font-weight="600" fill="#1a1a1a">6</text>
+    <text x="56" y="158" text-anchor="middle" font-size="11" fill="#595959">2026-06-19</text>
+  </g>
+</svg>
+
+    <figcaption>Brief history as small multiples on a shared scale; the need-you bar trends down as memory learns the founder. Source data: briefs/sample.brief.json, briefs/sample-after-learn.brief.json (committed, synthetic). Regenerate: node bin/right-hand-viz.mjs</figcaption>
+  </figure>
+</main>
+</body>
+</html>
